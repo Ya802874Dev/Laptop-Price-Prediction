@@ -1,11 +1,20 @@
 # Laptop Price Prediction
 
-This project was completed during my Data Science internship at Pathline Training Academy.
+This project was completed during my **Data Science Internship at Pathline Training Academy**.
 
 ## Project Overview
-The goal of this project is to predict laptop prices based on their specifications using Machine Learning.
+The goal of this project is to build a Machine Learning model that predicts laptop prices based on hardware specifications such as RAM, CPU, GPU, storage, and brand.
 
-## Tools Used
+## Workflow
+1. Data Cleaning
+2. Exploratory Data Analysis (EDA)
+3. Feature Engineering
+4. Data Preprocessing
+5. Model Training
+6. Hyperparameter Tuning
+7. Model Evaluation
+
+## Tools & Libraries
 - Python
 - Pandas
 - NumPy
@@ -13,13 +22,12 @@ The goal of this project is to predict laptop prices based on their specificatio
 - Seaborn
 - Scikit-learn
 
-## Project Steps
-- Data Cleaning
-- Exploratory Data Analysis (EDA)
+## Key Skills Demonstrated
+- Data Analysis
+- Machine Learning Modeling
 - Feature Engineering
-- Model Training
 - Hyperparameter Tuning
-- Model Evaluation
+- Data Visualization
 
 ## Author
-Youssef Ashraf Saber
+**Youssef Ashraf Saber**
